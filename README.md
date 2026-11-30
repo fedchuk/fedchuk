@@ -11,6 +11,7 @@ Kotlin · Spring Boot 4 · PostgreSQL · Spring Security (JWT + sessions) · tra
 
 **[Worktick](https://getworktick.com)**: a full-stack field service app for small teams: plan jobs, send technicians and get proof of work (photos, checklists, customer signatures), plus shifts and timesheets.
 Kotlin Multiplatform (Android + iOS) · Compose Multiplatform · Ktor server · PostgreSQL/PostGIS · Exposed · Flyway · JWT auth · SSE · FCM push · Google Play Billing · Docker · CI/CD with health-check rollback.
+[Website](https://getworktick.com) · [Google Play](https://play.google.com/store/apps/details?id=com.getworktick.app)
 
 ### 📱 Apps on Google Play
 
