@@ -1,6 +1,6 @@
 # Hi, I'm Maksym 👋
 
-Senior Software Engineer from Ukraine, based in Valencia, Spain.
+Senior Software Engineer from Ukraine, based in Cannes, France.
 
 For 10+ years I have been building on the JVM: Android apps, Kotlin Multiplatform, and Android Automotive on pure AOSP (HAL, CarService, SystemUI, CAN bus). I also build backends with Kotlin, Spring Boot and Ktor, and ship my own products end to end, from the server to the app stores.
 
