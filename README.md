@@ -4,10 +4,12 @@ Senior Software Engineer from Ukraine, based in Valencia, Spain.
 
 For 10+ years I have been building on the JVM: Android apps, Kotlin Multiplatform, and Android Automotive on pure AOSP (HAL, CarService, SystemUI, CAN bus). I also build backends with Kotlin, Spring Boot and Ktor, and ship my own products end to end, from the server to the app stores.
 
+🌐 **[fedchuk.dev](https://fedchuk.dev)**: what I build for clients, my projects and how to reach me.
+
 ### 🔭 Featured projects
 
-**[Passly](https://github.com/fedchuk/passly-server)**: a multi-tenant SaaS backend for restaurants.
-Kotlin · Spring Boot 4 · PostgreSQL · Spring Security (JWT + sessions) · transactional outbox with Kafka · Testcontainers · CI/CD to Heroku.
+**[Passly](https://github.com/fedchuk/passly-server)**: a multi-tenant SaaS backend for restaurants, live at [passly.fedchuk.dev](https://passly.fedchuk.dev/swagger-ui.html).
+Kotlin · Spring Boot 4 · PostgreSQL · Spring Security (JWT + sessions) · transactional outbox with Kafka · Testcontainers · Docker · CI/CD to Hetzner.
 
 **[Worktick](https://getworktick.com)**: a full-stack field service app for small teams: plan jobs, send technicians and get proof of work (photos, checklists, customer signatures), plus shifts and timesheets.
 Kotlin Multiplatform (Android + iOS) · Compose Multiplatform · Ktor server · PostgreSQL/PostGIS · Exposed · Flyway · JWT auth · SSE · FCM push · Google Play Billing · Docker · CI/CD with health-check rollback.
@@ -30,4 +32,4 @@ Kotlin Multiplatform · Compose Multiplatform · Room · Koin · ML Kit · WorkM
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/maksym-fedchuk/) · fedchuk.max@gmail.com
+[fedchuk.dev](https://fedchuk.dev) · [LinkedIn](https://www.linkedin.com/in/maksym-fedchuk/) · [Telegram](https://t.me/maksym_f) · fedchuk.max@gmail.com
