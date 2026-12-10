@@ -23,6 +23,15 @@ Kotlin Multiplatform · Compose Multiplatform · Room · Koin · Ktor client · 
 **[Wordstack](https://play.google.com/store/apps/details?id=com.wordstack.wordstack)**: English vocabulary app with flashcards and SM-2 spaced repetition, CEFR onboarding, statistics and offline translation.
 Kotlin Multiplatform · Compose Multiplatform · Room · Koin · ML Kit · WorkManager · Firebase Crashlytics & Analytics.
 
+**[Taffrail](https://play.google.com/store/apps/details?id=dev.fedchuk.taffrail)**: GPS boat speedometer in knots: course and speed trend, sun-readable Captain mode, track recording on a map with GPX and FIT export, and an anchor alarm that runs with the screen off. Location stays on the phone.
+Kotlin Multiplatform · Compose Multiplatform · Room · Koin · MapLibre · foreground location service · Google Play Billing.
+
+**[Debertz](https://play.google.com/store/apps/details?id=com.fedchuk.deberc)**: the Debertz (Klaberjass) card game against bots for 2, 3 or 4 players or two pairs, with three bot levels, optional house rules and statistics.
+Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure Kotlin.
+
+**[Baraja Viva](https://play.google.com/store/apps/details?id=com.fedchuk.barajaviva)**: Chinchón and Brisca with the classic Spanish deck against the computer, with Argentina or Spain rules, three levels, hints and statistics. Offline, no account.
+Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure Kotlin.
+
 ### 🛠 Tech
 
 **Languages:** Kotlin, Java
