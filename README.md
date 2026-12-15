@@ -35,6 +35,9 @@ Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure K
 **[Belote Vive](https://play.google.com/store/apps/details?id=com.fedchuk.belotevive)**: classic Belote and Coinche against bots, two against two, with announcements, belote and rebelote, coinche and surcoinche, three bot levels and statistics for each game. Offline, no chips and no casino.
 Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure Kotlin.
 
+**[Route 1000 km](https://play.google.com/store/apps/details?id=dev.fedchuk.route1000)**: a road-race card game with electric cars for 2 to 4 players: drive exactly 1000 km, slow the bots down with hazards, get going again with remedies, lay down safeties and answer with a coup fourré. Three bot levels and statistics. Offline.
+Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure Kotlin.
+
 ### 🛠 Tech
 
 **Languages:** Kotlin, Java
