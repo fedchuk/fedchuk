@@ -32,6 +32,9 @@ Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure K
 **[Baraja Viva](https://play.google.com/store/apps/details?id=com.fedchuk.barajaviva)**: Chinchón and Brisca with the classic Spanish deck against the computer, with Argentina or Spain rules, three levels, hints and statistics. Offline, no account.
 Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure Kotlin.
 
+**[Belote Vive](https://play.google.com/store/apps/details?id=com.fedchuk.belotevive)**: classic Belote and Coinche against bots, two against two, with announcements, belote and rebelote, coinche and surcoinche, three bot levels and statistics for each game. Offline, no chips and no casino.
+Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure Kotlin.
+
 ### 🛠 Tech
 
 **Languages:** Kotlin, Java
