@@ -34,7 +34,7 @@ Flutter · Dart · Riverpod · freezed · drift · flutter_map · Open Charge Ma
 **[Debertz](https://play.google.com/store/apps/details?id=com.fedchuk.deberc)**: the Debertz (Klaberjass) card game against bots for 2, 3 or 4 players or two pairs, with three bot levels, optional house rules and statistics.
 Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure Kotlin.
 
-**[Baraja Viva](https://play.google.com/store/apps/details?id=com.fedchuk.barajaviva)**: Chinchón and Brisca with the classic Spanish deck against the computer, with Argentina or Spain rules, three levels, hints and statistics. Offline, no account.
+**[Baraja Viva](https://play.google.com/store/apps/details?id=com.fedchuk.barajaviva)**: five classic Spanish-deck card games against the computer: Chinchón, Brisca, Escoba, Tute and Siete y medio, with three levels, hints, rules with examples and statistics. Offline, no account.
 Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure Kotlin.
 
 **[Belote Vive](https://play.google.com/store/apps/details?id=com.fedchuk.belotevive)**: classic Belote and Coinche against bots, two against two, with announcements, belote and rebelote, coinche and surcoinche, three bot levels and statistics for each game. Offline, no chips and no casino.
