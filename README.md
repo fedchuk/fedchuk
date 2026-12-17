@@ -2,7 +2,7 @@
 
 Senior Software Engineer from Ukraine, based in Cannes, France.
 
-For 10+ years I have been building on the JVM: Android apps, Kotlin Multiplatform, and Android Automotive on pure AOSP (HAL, CarService, SystemUI, CAN bus). I also build backends with Kotlin, Spring Boot and Ktor, and ship my own products end to end, from the server to the app stores.
+For 10+ years I have been building on the JVM: Android apps, Kotlin Multiplatform, and Android Automotive on pure AOSP (HAL, CarService, SystemUI, CAN bus). For Android and iOS I use Kotlin Multiplatform or Flutter, depending on the product. I also build backends with Kotlin, Spring Boot and Ktor, and ship my own products end to end, from the server to the app stores.
 
 🌐 **[fedchuk.dev](https://fedchuk.dev)**: what I build for clients, my projects and how to reach me.
 
@@ -26,6 +26,11 @@ Kotlin Multiplatform · Compose Multiplatform · Room · Koin · ML Kit · WorkM
 **[Taffrail](https://play.google.com/store/apps/details?id=dev.fedchuk.taffrail)**: GPS boat speedometer in knots: course and speed trend, sun-readable Captain mode, track recording on a map with GPX and FIT export, and an anchor alarm that runs with the screen off. Location stays on the phone.
 Kotlin Multiplatform · Compose Multiplatform · Room · Koin · MapLibre · foreground location service · Google Play Billing.
 
+**[Plugly](https://play.google.com/store/apps/details?id=dev.fedchuk.plugly)**: EV charging map filtered for your car: pick your model once and only stations with its connectors and the power you need stay on the map, with live result counts, station details, directions in Google Maps or Waze, favorites and offline areas. No account, no tracking.
+Flutter · Dart · Riverpod · freezed · drift · flutter_map · Open Charge Map API · Stadia Maps.
+
+### 🎮 Games on Google Play
+
 **[Debertz](https://play.google.com/store/apps/details?id=com.fedchuk.deberc)**: the Debertz (Klaberjass) card game against bots for 2, 3 or 4 players or two pairs, with three bot levels, optional house rules and statistics.
 Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure Kotlin.
 
@@ -40,9 +45,9 @@ Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure K
 
 ### 🛠 Tech
 
-**Languages:** Kotlin, Java
+**Languages:** Kotlin, Java, Dart
 **Backend:** Spring Boot, Ktor, Spring Security, JPA/Hibernate, Exposed, PostgreSQL, Flyway, Kafka, REST, OpenAPI
-**Mobile:** Android, Kotlin Multiplatform, Compose Multiplatform, Room, Koin, MVI, Google Play Billing, Firebase
+**Mobile:** Android, Kotlin Multiplatform, Compose Multiplatform, Flutter, Riverpod, Room, Koin, MVI, Google Play Billing, Firebase
 **Tools:** Gradle, Docker, GitHub Actions, Testcontainers
 
 ### 📫 Contact
