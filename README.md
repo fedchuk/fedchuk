@@ -43,6 +43,9 @@ Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure K
 **[Route 1000 km](https://play.google.com/store/apps/details?id=dev.fedchuk.route1000)**: a road-race card game with electric cars for 2 to 4 players: drive exactly 1000 km, slow the bots down with hazards, get going again with remedies, lay down safeties and answer with a coup fourré. Three bot levels and statistics. Offline.
 Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure Kotlin.
 
+**[Diner Eights](https://play.google.com/store/apps/details?id=dev.fedchuk.dinereights)**: Crazy Eights against 1 to 3 bots in a 1950s American diner, with seven national rule sets (Crazy Eights, 8 Américain, Mau-Mau, Ocho Loco, Pesten, Makao, Prší), six house rules such as "Last card!" with catching, three bot levels and statistics for each game. Offline, 11 languages.
+Kotlin Multiplatform · Compose Multiplatform · rules engine and bots in pure Kotlin.
+
 ### 🛠 Tech
 
 **Languages:** Kotlin, Java, Dart
